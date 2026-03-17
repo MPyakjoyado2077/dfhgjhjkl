@@ -1,0 +1,47 @@
+2026-03-17 16:42:49.327 +05:00 [INF] Now listening on: http://localhost:5207
+2026-03-17 16:42:49.727 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-17 16:42:49.730 +05:00 [INF] Hosting environment: Development
+2026-03-17 16:42:49.738 +05:00 [INF] Content root path: C:\Users\user\Desktop\examdotnet-adonet\exam4\WebApi
+2026-03-17 16:50:33.132 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5207/ - null null
+2026-03-17 16:50:33.604 +05:00 [WRN] Failed to determine the https port for redirect.
+2026-03-17 16:50:33.760 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5207/ - 404 0 null 656.2717ms
+2026-03-17 16:50:39.716 +05:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5207/, Response status code: 404
+2026-03-17 16:50:58.828 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5207/swagger/index.html - null null
+2026-03-17 16:50:59.240 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5207/swagger/index.html - 200 null text/html;charset=utf-8 412.9036ms
+2026-03-17 16:51:45.114 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5207/swagger/swagger-ui.css - null null
+2026-03-17 16:51:45.169 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5207/swagger/index.css - null null
+2026-03-17 16:51:47.974 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5207/swagger/swagger-ui-bundle.js - null null
+2026-03-17 16:51:48.709 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5207/swagger/swagger-ui.css - 200 23647 text/css 3595.3577ms
+2026-03-17 16:51:51.085 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5207/swagger/swagger-ui-standalone-preset.js - null null
+2026-03-17 16:51:51.239 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5207/swagger/index.css - 200 152 text/css 6069.8204ms
+2026-03-17 16:51:51.378 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5207/swagger/index.js - null null
+2026-03-17 16:51:56.044 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5207/swagger/index.js - 200 null application/javascript;charset=utf-8 4666.3822ms
+2026-03-17 16:51:53.104 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5207/swagger/swagger-ui-standalone-preset.js - 200 77352 text/javascript 2022.7623ms
+2026-03-17 16:51:53.012 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5207/swagger/swagger-ui-bundle.js - 200 424767 text/javascript 5038.1994ms
+2026-03-17 16:52:19.791 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5207/swagger/v1/swagger.json - null null
+2026-03-17 16:52:19.793 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5207/swagger/favicon-32x32.png - null null
+2026-03-17 16:52:20.040 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5207/swagger/favicon-32x32.png - 200 628 image/png 247.5137ms
+2026-03-17 16:52:20.487 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5207/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 695.1866ms
+2026-03-17 16:52:33.487 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5207/api/bookings/company/2 - null null
+2026-03-17 16:52:33.537 +05:00 [INF] Executing endpoint 'WebAPI.Controllers.BookingControllers.GetByCompany (WebApi)'
+2026-03-17 16:52:33.769 +05:00 [INF] Route matched with {action = "GetByCompany", controller = "BookingControllers"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetByCompany(Int32) on controller WebAPI.Controllers.BookingControllers (WebApi).
+2026-03-17 16:52:33.887 +05:00 [INF] Запрос на получение бронирований компании 2
+2026-03-17 16:52:34.357 +05:00 [INF] Получение бронирований компании 2
+2026-03-17 16:52:39.141 +05:00 [INF] Executed action WebAPI.Controllers.BookingControllers.GetByCompany (WebApi) in 5339.7411ms
+2026-03-17 16:52:39.159 +05:00 [INF] Executed endpoint 'WebAPI.Controllers.BookingControllers.GetByCompany (WebApi)'
+2026-03-17 16:52:39.252 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5207/api/bookings/company/2 - 500 null application/json; charset=utf-8 5765.0204ms
+2026-03-17 16:55:19.523 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5207/api/bookings - application/json 138
+2026-03-17 16:55:19.689 +05:00 [INF] Executing endpoint 'WebAPI.Controllers.BookingControllers.Create (WebApi)'
+2026-03-17 16:55:20.954 +05:00 [INF] Route matched with {action = "Create", controller = "BookingControllers"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(Domain.DTOs.CreateBookingRequest) on controller WebAPI.Controllers.BookingControllers (WebApi).
+2026-03-17 16:55:21.157 +05:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-03-17 16:55:21.238 +05:00 [INF] Executed action WebAPI.Controllers.BookingControllers.Create (WebApi) in 277.8052ms
+2026-03-17 16:55:21.250 +05:00 [INF] Executed endpoint 'WebAPI.Controllers.BookingControllers.Create (WebApi)'
+2026-03-17 16:55:21.254 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5207/api/bookings - 400 null application/problem+json; charset=utf-8 1734.7314ms
+2026-03-17 16:56:19.285 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5207/api/bookings - application/json 137
+2026-03-17 16:56:19.289 +05:00 [INF] Executing endpoint 'WebAPI.Controllers.BookingControllers.Create (WebApi)'
+2026-03-17 16:56:19.296 +05:00 [INF] Route matched with {action = "Create", controller = "BookingControllers"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(Domain.DTOs.CreateBookingRequest) on controller WebAPI.Controllers.BookingControllers (WebApi).
+2026-03-17 16:56:19.541 +05:00 [INF] Запрос на создание бронирования CompanyId=2, WorkspaceId=0
+2026-03-17 16:56:19.870 +05:00 [INF] Executed action WebAPI.Controllers.BookingControllers.Create (WebApi) in 469.2236ms
+2026-03-17 16:56:19.880 +05:00 [INF] Executed endpoint 'WebAPI.Controllers.BookingControllers.Create (WebApi)'
+2026-03-17 16:56:19.915 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5207/api/bookings - 500 null application/json; charset=utf-8 630.7077ms
+2026-03-17 17:12:44.004 +05:00 [INF] Application is shutting down...
